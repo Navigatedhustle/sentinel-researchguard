@@ -25,3 +25,11 @@ See [verification evidence and limitations](docs/VERIFICATION.md). Tests disting
 Select a canonical V6 pipeline, pin environment and dataset-generation seeds, separate training/evaluation contamination checks and publish synthetic-only reproducibility evidence after a dedicated rerun.
 
 For route/source details see [architecture](docs/ARCHITECTURE.md).
+
+## License
+
+The original application source in this revision is licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`).
+
+See [license scope and attributions](docs/LICENSE-STATUS.md) for component terms.
+
+Separately licensed components, model weights, datasets and media retain their own terms. The license does not grant rights to use third party branding or imply endorsement.
